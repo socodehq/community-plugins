@@ -18,6 +18,7 @@ Merged plugins reach the store soon after, with no key or token on your side.
 
 - Malware, plugins that do not work, and copyright violations.
 - Minified, obfuscated or compiled code in place of its source.
+- `artifacts` in the manifest: programs are built here, not downloaded from elsewhere.
 - Code downloaded and run after the review.
 - Collecting or sending data without saying so in the README.
 - Advertising, selling inside the plugin, and copies of a listed plugin.
