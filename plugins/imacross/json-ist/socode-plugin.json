@@ -1,0 +1,59 @@
+{
+  "manifestVersion": 1,
+  "id": "json-ist",
+  "name": "json.ist",
+  "version": "1.0.0",
+  "description": "Explore, search and edit JSON files as a tree, a table or columns, beside their text. Format, sort, repair and convert them.",
+  "author": {
+    "name": "imacross",
+    "url": "https://github.com/imacross"
+  },
+  "license": "MIT",
+  "homepage": "https://json.ist",
+  "repository": "https://github.com/socodehq/community-plugins/tree/main/plugins/imacross/json-ist",
+  "icon": "images/icon.svg",
+  "keywords": [
+    "json",
+    "jsonpath",
+    "tree",
+    "table",
+    "geojson",
+    "har"
+  ],
+  "categories": [
+    "editors"
+  ],
+  "engines": {
+    "socode": ">=0.1.0"
+  },
+  "execution": "web",
+  "contributes": {
+    "customEditors": [
+      {
+        "id": "json-ist",
+        "title": "json.ist",
+        "icon": "images/icon.svg",
+        "extensions": [
+          ".json",
+          ".geojson",
+          ".har"
+        ],
+        "entry": "editor/index.html",
+        "priority": "option",
+        "contentKind": "text"
+      }
+    ]
+  },
+  "screenshots": [
+    {
+      "path": "images/tree.jpg",
+      "alt": "A JSON file as text on the left and as a tree on the right",
+      "caption": "The text and the tree side by side"
+    },
+    {
+      "path": "images/table.jpg",
+      "alt": "An array of orders shown as a table with sortable columns",
+      "caption": "A list of objects as a table"
+    }
+  ]
+}

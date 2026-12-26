@@ -1,0 +1,13 @@
+{
+  "tagline": "Explore, search and edit JSON as a tree, a table or columns.",
+  "build": {
+    "kind": "npm",
+    "node": "26"
+  },
+  "files": [
+    "editor",
+    "images",
+    "THIRD_PARTY_NOTICES.txt"
+  ],
+  "support": "https://github.com/socodehq/community-plugins/issues"
+}
