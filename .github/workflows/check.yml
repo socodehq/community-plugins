@@ -12,7 +12,7 @@ concurrency:
 
 env:
   # The socode-catalog tool, pinned to a commit of socodehq/socode.
-  SOCODE_REF: c107fc5f079101775822c7f8f3540b51a04995e5
+  SOCODE_REF: cd7d9f0c86a9515610ea1f8b75e92ef7dcb1b81d
 
 jobs:
   plan:
